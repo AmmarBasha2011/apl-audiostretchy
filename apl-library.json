@@ -1,0 +1,20 @@
+{
+  "name": "audiostretchy",
+  "package": "audiostretchy",
+  "version": "1.0.0",
+  "title": "مكتبة audiostretchy — مكتبة audiostretchy للغة APL للغة APL",
+  "description": "مكتبة audiostretchy للغة APL. كلمات عربية للغة APL تلف حزمة audiostretchy.",
+  "entry": "audiostretchy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "audiostretchy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "audiostretchy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-audiostretchy"
+}
