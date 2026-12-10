@@ -3,7 +3,7 @@
  "package": "audiostretchy",
  "version": "1.0.0",
  "title": "مكتبة audiostretchy للغة APL",
- "description": "مكتبة audiostretchy للغة APL. كلمات عربية للغة APL تلف حزمة audiostretchy.",
+ "description": "تمديد زمن الصوت بجودة عالية بأسماء عربية: بناء المكتبة وتجميعها وتنظيفها.",
  "entry": "audiostretchy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
